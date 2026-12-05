@@ -1,0 +1,6 @@
+-c constraints.txt
+bandit==1.8.6
+packaging==25.0
+pydantic==2.11.7
+ruff==0.12.12
+streamlit==1.49.1
